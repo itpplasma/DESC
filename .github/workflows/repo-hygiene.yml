@@ -9,9 +9,9 @@ permissions:
   contents: read
 jobs:
   repo-hygiene:
-    uses: itpplasma/.github/.github/workflows/repo-hygiene.yml@82372f3b5251ea67a9d572828c94b6cc69d70024
+    uses: itpplasma/.github/.github/workflows/repo-hygiene.yml@dc8c52709921c300a36493158c2b5bb849c2a007
     with:
-      hygiene-revision: 82372f3b5251ea67a9d572828c94b6cc69d70024
+      hygiene-revision: dc8c52709921c300a36493158c2b5bb849c2a007
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || format('{0}-{1}', github.ref, github.run_id) }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
